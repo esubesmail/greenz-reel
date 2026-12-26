@@ -32,8 +32,6 @@
 💬 የዛሬውን ዋጋ፣ የአከፋፈሉን ዝርዝር እና የቤቶቹን ፕላን ይፈልጋሉ?
 👇 ኮሜንት ላይ "ግሪንዝ" ብለው ይጻፉ፣ እልክልዎታለሁ።
 
-📞 Esubalew፦ 055 775 2674
-
 #ዱባይ #ግሪንዝ #ሐበሻ #ቤት #DubaiRealEstate #Greenz #DubaiTownhouse #HabeshaInDubai #EthiopiansInDubai
 ```
 
@@ -61,7 +59,7 @@
 
 📩 የዛሬውን ዋጋ እና የአከፋፈሉን ዝርዝር ለማግኘት መልእክት ይላኩልኝ ወይም ይደውሉ።
 
-Esubalew | 055 775 2674
+Esubalew
 
 #DubaiRealEstate #OffPlan #Greenz #DubaiProperty #ዱባይ
 ```
